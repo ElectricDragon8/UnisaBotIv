@@ -1,6 +1,6 @@
 {
   "dependencies": {
-    "com.cesium.unity": "file:C:/Users/bianc/Downloads/com.cesium.unity-1.27.0.tgz",
+    "com.cesium.unity": "1.27.0",
     "com.unity.ai.assistant": "2.23.0-pre.1",
     "com.unity.ai.inference": "2.6.1",
     "com.unity.collab-proxy": "2.15.0",
@@ -54,7 +54,7 @@
   "scopedRegistries": [
     {
       "name": "Cesium",
-      "url": "https://www.google.com/url?sa=E&q=https%3A%2F%2Funity.pkg.cesium.com",
+      "url": "https://unity.pkg.cesium.com",
       "scopes": [
         "com.cesium.unity"
       ]

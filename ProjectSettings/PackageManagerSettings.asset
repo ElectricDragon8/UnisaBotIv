@@ -34,7 +34,7 @@ MonoBehaviour:
   m_ScopedRegistries:
   - m_Id: scoped:project:Cesium
     m_Name: Cesium
-    m_Url: https://www.google.com/url?sa=E&q=https%3A%2F%2Funity.pkg.cesium.com
+    m_Url: https://unity.pkg.cesium.com
     m_Scopes:
     - com.cesium.unity
     m_IsDefault: 0
@@ -50,7 +50,7 @@ MonoBehaviour:
     m_Modified: 0
     m_ErrorMessage: 
     m_UserModificationsEntityId:
-      m_rawData: 1099511639307
+      m_rawData: 1099511639301
     m_OriginalEntityId:
-      m_rawData: 1099511639306
+      m_rawData: 1099511639299
   m_LoadAssets: 0
